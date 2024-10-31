@@ -28,7 +28,8 @@ Work Plan
 
 [ProjectDocuments](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/tree/main/Documents)
 
-
+### Advisor:
+[Abdül Kadir GÖRÜR](https://github.com/abdulkadirgorur)
 
 
 
