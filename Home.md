@@ -26,7 +26,7 @@ Serhat Yıldız                                       202211404
 
 Work Plan
 
-![Ekran Görüntüsü (172)](https://github.com/user-attachments/assets/82bb1c3e-5735-4c2a-ba84-6128370bd233)
+![Ekran Görüntüsü (299)](https://github.com/user-attachments/assets/84f9984b-731a-436a-b5f3-890e180727dd)
 
 ### Project Documents:
 
