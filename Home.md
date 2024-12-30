@@ -9,24 +9,41 @@ This project involves the development of a music survey application that gathers
 The next phase of the project involves developing a website and mobile applications to make these survey-based analyses accessible to a wider audience and to enrich user experience. Through these platforms, individuals will be able to experience music from various emotional perspectives and share their musical experiences within a community. This study aims to deepen the understanding of the connection between musical preferences and emotional responses, offering new insights into the psychological impact of music based on extensive data.
 
 ### Team Members                         
-Hamza Basil Waheed                   201911500 
 
-Kübra Begüm Üleş                        201611059
+Kübra Begüm Üleş                         201611059
 
-Samed Tuğkan Çinko                   201811020 
+Samed Tuğkan Çinko                       201811020 
 
-Selin Uzunoğlu                           202011401
+Hamza Basil Waheed                       201911500 
 
-Serhat Yıldız                            202211404
+Selin Uzunoğlu                                  202011401
 
-Taha Emre KARATAŞ                    202011025
+Taha Emre KARATAŞ                        202011025
+
+Serhat Yıldız                                       202211404
+
+
 
 Work Plan
 
 ![Ekran Görüntüsü (172)](https://github.com/user-attachments/assets/82bb1c3e-5735-4c2a-ba84-6128370bd233)
 
+### Project Documents:
 
 [ProjectDocuments](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/tree/main/Documents)
+
+[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/WorkPlan/Work_Planceng407.xlsx)
+
+[Project Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/LiteratureReview/Ceng407literatureReviewupdated.pdf)
+
+
+[Project Software Requirement Specification (SRS) ](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/CENG407SRSDOCUMENT/CENG407SRS_7.pdf)
+
+[Project Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/CENG407SDD_DOCUMENT/ceng407SDD_2.pdf)
+
+
+
+
 
 ### Advisor:
 [Abdül Kadir GÖRÜR](https://github.com/abdulkadirgorur)
