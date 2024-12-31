@@ -42,120 +42,59 @@ Given the sensitivity of emotional and personal data, robust security measures a
 This document provides essential guidelines for developers, project managers, and stakeholders to ensure clarity on the project’s purpose, functions, and objectives. It aligns all phases of development to meet user needs and deliver an engaging, user-centered experience. Ultimately, this project aims to gather valuable emotional data and enhance users’ understanding of how music affects their emotions.
 
 ---
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>:</p>
+<hr>
+<h2>1.3 Glossary</h2>
 
-## 1.3 Glossary
+Term | Definition
+-- | --
+AI (Artificial Intelligence) | The simulation of human intelligence by machines, often used in data analysis, pattern recognition, and emotion prediction. AI enables EmoTagger to process and analyze emotional data to improve recommendations.
+API (Application Programming Interface) | A set of protocols and tools allowing different software applications to communicate and share data, enabling EmoTagger to integrate with third-party services like music platforms.
+Annotation | The process of labeling or tagging data (in this case, music) with relevant information, such as emotions, to make it useful for machine learning and analytics.
+Backend | The server-side part of EmoTagger, where data processing, storage, and retrieval are managed. This supports functionalities such as data storage, emotion analysis, and user management.
+Crowdsourcing | The process of gathering input from a large group of people online, used in EmoTagger to collect emotional labels from a diverse user base, enhancing the emotional dataset and improving machine learning models through varied perspectives.
+Community Engagement | A feature allowing users to interact, share, and discuss their emotional responses to music within EmoTagger, creating a social and interactive experience.
+Classification | In the context of EmoTagger, the grouping of music based on emotions, moods, or other factors for easier recommendation and analysis.
+Data Annotation | Specifically for audio and music, this involves categorizing and tagging audio files based on predefined emotional criteria, which becomes valuable training material for AI and ML applications.
+Data Privacy | Measures ensuring that user information and emotional responses are protected from unauthorized access, adhering to legal and ethical standards.
+Data Repository | A centralized storage within EmoTagger that contains emotional responses and related data for analysis and visualization.
+DBMS (Database Management System) | Software used to create, manage, and interact with databases, where EmoTagger’s user and survey data is stored and managed.
+Emotion Annotation | Tagging songs with specific emotions, such as happiness or sadness, based on user feedback. This helps in understanding and analyzing the emotional effects of music.
+Emotion Spectrum | A range of emotions (e.g., joy, calmness, nostalgia) that users can select to describe their reactions to a song, allowing EmoTagger to capture complex emotional responses.
+Encryption | The process of encoding data to protect it during transmission or storage, ensuring that only authorized users can access sensitive information within EmoTagger.
+Frontend | The client-side or user-facing part of EmoTagger, where users interact with the application through interfaces such as forms, buttons, and visualizations.
+FTP (File Transfer Protocol) | A network protocol used to transfer files between computers, which may be used in managing EmoTagger’s server files.
+Gamification | Using game-like elements (e.g., points, badges, challenges) in EmoTagger to increase user engagement, motivating users to actively participate in the survey and data labeling.
+Interface | The visual and interactive components of EmoTagger (e.g., buttons, menus, survey forms) that allow users to interact with the application.
+JSON (JavaScript Object Notation) | A lightweight data format used for exchanging structured data between EmoTagger’s client and server, making it easier to send user feedback and emotional data.
+Leaderboard | A ranking system within EmoTagger that displays top contributors, encouraging users to engage more actively by ranking based on contributions like surveys and annotations.
+Machine Learning (ML) | A subset of AI that enables EmoTagger to learn from data and predict trends in emotional responses, supporting emotion analysis and improving recommendation systems.
+Metadata | Data about data. For EmoTagger, metadata may include song details like title, artist, and genre, which help in organizing and analyzing user responses.
+Primary Emotions | Basic emotions such as happiness, sadness, anger, or fear, which are universally recognized and easy to identify.
+Profile | A personal section where users can manage their EmoTagger account, view past activity, and track engagement metrics.
+Real-Time Data Processing | The ability of EmoTagger to analyze and process data as soon as it is inputted, allowing users to see immediate feedback or trends.
+Registered Users | Individuals who create an account in EmoTagger, enabling them to participate in surveys, earn rewards, and access exclusive community features.
+Scalability | The ability of EmoTagger to expand its system capacity to support a growing user base and data without affecting performance.
+Secondary Emotions | More complex emotions, such as nostalgia or serenity, providing a nuanced view of user responses beyond basic emotions.
+Sentiment Analysis | The process of analyzing text or audio to determine the emotional tone, potentially used in EmoTagger to analyze free-text comments for emotional content.
+Survey | A set of questions provided to users to gather feedback on their emotional response to specific songs, creating a foundation for emotion annotations.
+Tagging | The process of labeling music with emotional markers, helping EmoTagger to categorize songs based on emotional responses for analysis and recommendations.
+Trend Graphs | Visual representations of patterns within EmoTagger that show how users’ emotional responses to songs change over time, allowing insights into popular emotional trends.
+UI (User Interface) | The visual components of EmoTagger, such as buttons, forms, and graphics, that users interact with.
+User Experience (UX) | The overall experience and satisfaction a user has while interacting with EmoTagger, impacted by design, usability, and system performance.
+Web Application | The web-based version of EmoTagger accessible through browsers, designed to offer similar functionalities to the mobile application for desktop users.
+XML (Extensible Markup Language) | A markup language used to structure data, often for data interchange between EmoTagger and other applications.
 
-### AI (Artificial Intelligence)
-The simulation of human intelligence by machines, often used in data analysis, pattern recognition, and emotion prediction. AI enables EmoTagger to process and analyze emotional data to improve recommendations.
 
-### API (Application Programming Interface)
-A set of protocols and tools allowing different software applications to communicate and share data, enabling EmoTagger to integrate with third-party services like music platforms.
+<hr>
+<p></p></body></html><!--EndFragment-->
+</body>
+</html>
 
-### Annotation
-The process of labeling or tagging data (in this case, music) with relevant information, such as emotions, to make it useful for machine learning and analytics.
+##  1.4 Overview of the Document
 
-### Backend
-The server-side part of EmoTagger, where data processing, storage, and retrieval are managed. This supports functionalities such as data storage, emotion analysis, and user management.
-
-### Crowdsourcing
-The process of gathering input from a large group of people online, used in EmoTagger to collect emotional labels from a diverse user base, enhancing the emotional dataset and improving machine learning models through varied perspectives.
-
-### Community Engagement
-A feature allowing users to interact, share, and discuss their emotional responses to music within EmoTagger, creating a social and interactive experience.
-
-### Classification
-In the context of EmoTagger, the grouping of music based on emotions, moods, or other factors for easier recommendation and analysis.
-
-### Data Annotation
-Specifically for audio and music, this involves categorizing and tagging audio files based on predefined emotional criteria, which becomes valuable training material for AI and ML applications.
-
-### Data Privacy
-Measures ensuring that user information and emotional responses are protected from unauthorized access, adhering to legal and ethical standards.
-
-### Data Repository
-A centralized storage within EmoTagger that contains emotional responses and related data for analysis and visualization.
-
-### DBMS (Database Management System)
-Software used to create, manage, and interact with databases, where EmoTagger’s user and survey data is stored and managed.
-
-### Emotion Annotation
-Tagging songs with specific emotions, such as happiness or sadness, based on user feedback. This helps in understanding and analyzing the emotional effects of music.
-
-### Emotion Spectrum
-A range of emotions (e.g., joy, calmness, nostalgia) that users can select to describe their reactions to a song, allowing EmoTagger to capture complex emotional responses.
-
-### Encryption
-The process of encoding data to protect it during transmission or storage, ensuring that only authorized users can access sensitive information within EmoTagger.
-
-### Frontend
-The client-side or user-facing part of EmoTagger, where users interact with the application through interfaces such as forms, buttons, and visualizations.
-
-### FTP (File Transfer Protocol)
-A network protocol used to transfer files between computers, which may be used in managing EmoTagger’s server files.
-
-### Gamification
-Using game-like elements (e.g., points, badges, challenges) in EmoTagger to increase user engagement, motivating users to actively participate in the survey and data labeling.
-
-### Interface
-The visual and interactive components of EmoTagger (e.g., buttons, menus, survey forms) that allow users to interact with the application.
-
-### JSON (JavaScript Object Notation)
-A lightweight data format used for exchanging structured data between EmoTagger’s client and server, making it easier to send user feedback and emotional data.
-
-### Leaderboard
-A ranking system within EmoTagger that displays top contributors, encouraging users to engage more actively by ranking based on contributions like surveys and annotations.
-
-### Machine Learning (ML)
-A subset of AI that enables EmoTagger to learn from data and predict trends in emotional responses, supporting emotion analysis and improving recommendation systems.
-
-### Metadata
-Data about data. For EmoTagger, metadata may include song details like title, artist, and genre, which help in organizing and analyzing user responses.
-
-### Primary Emotions
-Basic emotions such as happiness, sadness, anger, or fear, which are universally recognized and easy to identify.
-
-### Profile
-A personal section where users can manage their EmoTagger account, view past activity, and track engagement metrics.
-
-### Real-Time Data Processing
-The ability of EmoTagger to analyze and process data as soon as it is inputted, allowing users to see immediate feedback or trends.
-
-### Registered Users
-Individuals who create an account in EmoTagger, enabling them to participate in surveys, earn rewards, and access exclusive community features.
-
-### Scalability
-The ability of EmoTagger to expand its system capacity to support a growing user base and data without affecting performance.
-
-### Secondary Emotions
-More complex emotions, such as nostalgia or serenity, providing a nuanced view of user responses beyond basic emotions.
-
-### Sentiment Analysis
-The process of analyzing text or audio to determine the emotional tone, potentially used in EmoTagger to analyze free-text comments for emotional content.
-
-### Survey
-A set of questions provided to users to gather feedback on their emotional response to specific songs, creating a foundation for emotion annotations.
-
-### Tagging
-The process of labeling music with emotional markers, helping EmoTagger to categorize songs based on emotional responses for analysis and recommendations.
-
-### Trend Graphs
-Visual representations of patterns within EmoTagger that show how users’ emotional responses to songs change over time, allowing insights into popular emotional trends.
-
-### UI (User Interface)
-The visual components of EmoTagger, such as buttons, forms, and graphics, that users interact with.
-
-### User Experience (UX)
-The overall experience and satisfaction a user has while interacting with EmoTagger, impacted by design, usability, and system performance.
-
-### Web Application
-The web-based version of EmoTagger accessible through browsers, designed to offer similar functionalities to the mobile application for desktop users.
-
-### XML (Extensible Markup Language)
-A markup language used to structure data, often for data interchange between EmoTagger and other applications.
-
----
-
-## 1.4 Overview of the Document
 The EmoTagger project is an innovative and comprehensive music survey application designed to deeply explore and understand the emotional connections users have with music. By allowing users to listen to a variety of songs and tag their emotional responses, the app builds a rich, extensive, and diverse dataset of these reactions. This valuable dataset serves multiple purposes, both personal and academic, enabling detailed study and analysis of how different types of music impact individuals emotionally. 
 
 The project leverages crowdsourcing techniques to gather a wide array of emotional interpretations from a diverse and varied group of users, thereby enhancing the dataset's accuracy, cultural depth, and richness. Gamification elements are thoughtfully integrated into the platform to keep users engaged, motivated, and encouraged to contribute regularly, ensuring that the dataset remains robust, comprehensive, and high-quality. 
