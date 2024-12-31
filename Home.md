@@ -28,7 +28,7 @@ Name Surname | Student Number |
 
 
 
-Work Plan
+# [Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/tree/main/Documents/WorkPlan)
 
 ![Ekran Görüntüsü (299)](https://github.com/user-attachments/assets/84f9984b-731a-436a-b5f3-890e180727dd)
 
