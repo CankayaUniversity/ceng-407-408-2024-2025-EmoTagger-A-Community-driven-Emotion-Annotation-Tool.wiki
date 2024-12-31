@@ -215,15 +215,18 @@ The application will require internet connectivity for data synchronization, but
 
 ### 3.2 Functional Requirements
 
-#### 3.2.1 User Registration and Profile Management Use Case
-**Use Case 1: User Registration and Profile Management**  
+
+
+### 3.2.1 User Registration and Profile Management Use Case
+
+**Use Case Name:** User Registration and Profile Management  
 **Use Case Number:** UC01  
 **Authors:** Begüm  
 **Actors:** Participant, Admin  
 **Overview:** Allows users (both participants and admin) to register, log in, manage their profile, and log out of the platform.  
-**Related Use Cases:** UC02 (Emotional Tagging of Songs), UC07 (Access Privacy Settings)  
+**Related Use Cases:** UC02 (Emotional Tagging of Songs), UC07 (Access Privacy Settings)
 
-**Typical Flow Description:**  
+#### Typical Flow Description:  
 **Precondition:** User must access the registration or login page.  
 1. User provides required information (e.g., username, email) on the registration page.  
 2. System validates information and creates a user profile if details are correct.  
@@ -231,129 +234,228 @@ The application will require internet connectivity for data synchronization, but
 4. Admin logs in using elevated credentials to access admin functionalities.  
 5. Both users can edit profile information, such as username and profile picture, from their profile management page.  
 6. User logs out to end the session.  
-**Post-condition:** User’s profile is registered, managed, or updated as needed.  
 
-**Alternative Flow Description:**  
+**Post-condition:** User’s profile is registered, managed, or updated as needed.
+
+#### Alternative Flow Description:  
 **Precondition:** The system detects incomplete or invalid information during registration.  
 1. System prompts user to re-enter missing or correct invalid information.  
 2. User submits corrected information.  
+
 **Post-condition:** User registration is completed successfully, and the system creates a new profile.  
-![image](https://github.com/user-attachments/assets/526cdb0b-159e-4dfb-bc7f-97c39b56592b)
-*Figure 1: User Registration and Profile Management*
+
+Figure 1: User Registration and Profile Management
+![image](https://github.com/user-attachments/assets/a2fdd7b6-3315-4d3c-bb69-102c29089389)
 
 ---
 
-#### 3.2.2 Emotional Tagging of Songs Use Case
-**Use Case 2: Emotional Tagging of Songs**  
+### 3.2.2 Emotional Tagging of Songs Use Case
+
+**Use Case Name:** Emotional Tagging of Songs  
 **Use Case Number:** UC02  
 **Authors:** Selin  
 **Actors:** Participant  
 **Overview:** Allows participants to select a song from a list, tag it with emotions they experience, and contribute to a crowdsourced emotional dataset. The system saves these emotional tags, updates the song’s emotional profile, and aggregates the data based on user contributions.  
-**Related Use Cases:** UC01 (User Registration and Profile Management), UC05 (Gamification for User Engagement)  
+**Related Use Cases:** UC01 (User Registration and Profile Management), UC05 (Gamification for User Engagement)
 
-**Typical Flow Description:**  
+#### Typical Flow Description:  
 **Precondition:** The user must log in and access the emotional tagging system.  
 1. Participant selects a song from the available list.  
-2. Participant tags the song with one or more emotions (e.g., happiness, nostalgia).  
+2. Participant tags the song with emotions (e.g., happiness, nostalgia).  
 3. System saves the emotional tags along with the song data.  
 4. System updates the overall emotional profile of the song based on user contributions.  
-5. Participant views the updated emotional profile.  
-**Post-condition:** The song's emotional profile is updated and reflects the aggregated tags provided by all participants.  
 
-**Alternative Flow Description:**  
+**Post-condition:** The song's emotional profile is updated and reflects the aggregated tags provided by all participants.
+
+#### Alternative Flow Description:  
 **Precondition:** The participant makes an error while tagging a song.  
-1. Participant selects the "Undo Tag" option to modify or remove a previously submitted tag.  
-2. System updates the emotional profile of the song accordingly.  
-**Post-condition:** The incorrect or unwanted tag is successfully removed or modified, and the system recalculates the song’s emotional profile.  
-![image](https://github.com/user-attachments/assets/28ca3d07-d7f3-44bb-8ac7-f13a52817460)
-*Figure 2: Emotional Tagging of Songs*
+1. Participant decides to undo a tag.  
+2. System removes or updates the tag.  
+
+**Post-condition:** The incorrect or unwanted tag is successfully removed or modified, and the system recalculates the song’s emotional profile.
+
+Figure 2: Emotional Tagging of Songs
+![image](https://github.com/user-attachments/assets/d10dbb8c-11a8-4571-8928-48116927e77a)
 
 ---
 
-#### 3.2.3 View Emotional Trends Use Case
-**Use Case 3: View Emotional Trends**  
+### 3.2.3 View Emotional Trends Use Case
+
+**Use Case Name:** View Emotional Trends  
 **Use Case Number:** UC03  
 **Authors:** Serhat  
 **Actors:** Participant  
-**Overview:** Describes how a participant can view aggregated emotional responses for a selected song, providing insights into how other users have emotionally responded to the same music.  
-**Related Use Case:** UC02 (Emotional Tagging of Songs)  
+**Overview:** Allows participants to view aggregated emotional responses for a selected song, providing insights into how other users have emotionally responded to the same music.  
+**Related Use Case:** UC02 (Emotional Tagging of Songs)
 
-**Typical Flow Description:**  
-**Precondition:** The user needs to be signed into the platform.  
-1. The participant goes to the song library or uses the search bar to choose a song.  
-2. The system obtains the combined emotional data for the chosen song, displaying the percentage of users who labeled the song with feelings such as "happy," "calm," "energetic," and so on.  
-3. The system presents emotional trends visually, through formats like pie charts or bar graphs.  
-4. The participant may narrow the data through specific criteria (e.g., demographics or time frame).  
-**Post-condition:** The participant observes the emotional patterns, obtaining an understanding of the overall emotional effect of the song on other users.  
+#### Typical Flow Description:  
+**Precondition:** The participant must be logged in to the platform.  
+1. The participant navigates to the song library or search bar and selects a song.  
+2. The system retrieves the aggregated emotional data for the selected song, showing the percentage of users who tagged the song with emotions like "happy," "calm," "energetic," etc.  
+3. The system displays the emotional trends in a visual format (e.g., pie chart or bar graph).  
+4. The participant can filter the data by criteria (e.g., demographics or time range).  
 
-**Alternative Flow Description:**  
+**Post-condition:** The participant views the emotional trends and gains insight into the general emotional impact of the song among other users.
+
+#### Alternative Flow Description:  
 **Precondition:** The system cannot retrieve the aggregated emotional data due to insufficient data points.  
 1. The participant selects a song to view emotional trends.  
-2. The system checks for the availability of sufficient emotional tags for this song.  
+2. The system checks for the availability of sufficient emotional tags.  
 3. The system notifies the participant that more emotional tags are needed to display trends.  
 4. The participant is prompted to tag the song with their own emotional response or return to the previous screen.  
-**Post-condition:** If the participant chooses to add a tag, their response contributes to building the dataset for future trend analysis.  
-![image](https://github.com/user-attachments/assets/9de075ef-4e71-4880-ad37-99058f40c84a)
-*Figure 3: View Emotional Trends*
+
+**Post-condition:** If the participant chooses to add a tag, their response contributes to building the dataset for future trend analysis.
+
+Figure 3: View Emotional Trends
+![image](https://github.com/user-attachments/assets/a21be5c7-da0e-4f37-9be4-70f343dd612c)
 
 ---
 
-#### 3.2.4 Crowdsourced Data Collection Use Case
-**Use Case 4: Crowdsourcing Emotional Tags for Songs**  
+### 3.2.4 Crowdsourced Data Collection Use Case
+
+**Use Case Name:** Crowdsourcing Emotional Tags for Songs  
 **Use Case Number:** UC04  
 **Authors:** Emre  
 **Actors:** Participant, Admin  
-**Overview:** Describes how participants add emotional tags to songs, creating a dataset via crowdsourcing. Admins ensure data quality and diversity.  
-**Related Use Cases:** UC02 (Emotional Tagging of Songs), UC08 (Song and Emotion Data Analysis) 
-![image](https://github.com/user-attachments/assets/366ccacb-ec40-4db2-b775-816bff904e57) 
-*Figure 4: Crowdsourcing Emotional Tags for Songs*
+**Overview:** Allows individuals to add emotional tags to songs, creating an extensive dataset via crowdsourcing. Participants label songs according to their emotional reactions, and the system captures this information. Admins oversee data quality and ensure dataset comprehensiveness.  
+**Related Use Cases:** UC02 (Emotional Tagging of Songs), UC08 (Song and Emotion Data Analysis)
+
+#### Typical Flow Description:  
+**Precondition:** The participant must be logged in to access the emotional tagging system.  
+1. The participant listens to and selects a song from the available list.  
+2. The system provides tagging options based on predefined emotions (e.g., "Happiness," "Sadness").  
+3. The participant assigns one or more emotional tags to the selected song.  
+4. The system records the emotional tags and updates the aggregated emotional dataset.  
+5. Admin reviews data volume and diversity to ensure the dataset is comprehensive.  
+
+**Post-condition:** The emotional dataset is updated with new participant contributions, enhancing its quality and coverage.
+
+#### Alternative Flow Description:  
+**Precondition:** The participant faces issues while tagging a song.  
+1. The system detects incomplete or invalid tagging input.  
+2. The system prompts the participant to correct or complete the tagging.  
+3. The participant resubmits valid emotional tags.  
+
+**Post-condition:** The dataset is updated with corrected tagging input, maintaining its integrity.
+
+Figure 4: Crowdsourcing Emotional Tags for Songs
+![image](https://github.com/user-attachments/assets/133f3896-a4f6-45c1-8e3d-5d4702fbeba8)
 
 ---
 
-#### 3.2.5 Gamification for User Engagement Use Case
-**Use Case 5: Gamification for User Engagement**  
+### 3.2.5 Gamification for User Engagement Use Case
+
+**Use Case Name:** Gamification for User Engagement  
 **Use Case Number:** UC05  
 **Authors:** Selin  
 **Actors:** Participant  
-**Overview:** Encourages user participation through gamification elements like points, badges, levels, challenges, and leaderboards.  
-**Related Use Cases:** UC02 (Emotional Tagging of Songs), UC08 (Song and Emotion Data Analysis)  
-![image](https://github.com/user-attachments/assets/33340cf8-ec6e-4d55-b5f0-ded4cab0f5e1)
-*Figure 5: Gamification for User Engagement*
+**Overview:** Encourages user participation through gamification elements, such as points, badges, levels, challenges, and leaderboards. Participants earn rewards by completing activities and track their achievements through a leaderboard and badge system.  
+**Related Use Cases:** UC02 (Emotional Tagging of Songs), UC08 (Song and Emotion Data Analysis)
+
+#### Typical Flow Description:  
+**Precondition:** The user must log in to access the gamification system.  
+1. User starts an activity (e.g., tagging a song or participating in a challenge).  
+2. System awards points and tracks progress.  
+3. User unlocks badges or levels when milestones are achieved.  
+4. System updates the leaderboard with points.  
+5. User views achievements and leaderboard standings.  
+
+**Post-condition:** The participant’s points, badges, and leaderboard position are updated in real-time.
+
+#### Alternative Flow Description:  
+**Precondition:** The participant fails to complete an activity or opts out.  
+1. System does not award points.  
+2. User views progress.  
+
+**Post-condition:** The system retains the current user progress without changes.
+
+Figure 5: Gamification for User Engagement
+![image](https://github.com/user-attachments/assets/71f90aae-f00f-4902-99a1-d04607e58377)
 
 ---
 
-#### 3.2.6 Settings and Preferences Management Use Case
-**Use Case 6: Settings and Preferences Management**  
+### 3.2.6 Settings and Preferences Management Use Case
+
+**Use Case Name:** Settings and Preferences Management  
 **Use Case Number:** UC06  
 **Authors:** Hamza  
 **Actors:** Participant, Admin  
-**Overview:** Enables users to adjust notification preferences, theme selection, and volume controls.  
-**Related Use Cases:** UC01 (User Registration and Profile Management)  
-![image](https://github.com/user-attachments/assets/989498e7-7d36-47d2-9632-f646ee1ad340)
-*Figure 6: Settings and Preferences Management*
+**Overview:** Allows users to adjust settings such as notification preferences, theme selection, and volume controls. Adjustments are saved for future sessions.  
+**Related Use Cases:** UC01 (User Registration and Profile Management)
+
+#### Typical Flow Description:  
+**Precondition:** The user must have access to the application.  
+1. User accesses the Settings menu.  
+2. User adjusts settings (e.g., volume control, theme, notifications).  
+3. System saves settings for future sessions.  
+
+**Post-condition:** The user’s customized settings are stored and applied in subsequent sessions.
+
+#### Alternative Flow Description:  
+**Precondition:** The user fails to save changes or exits the settings menu.  
+1. System does not apply unsaved settings.  
+2. User retains previous settings.  
+
+**Post-condition:** No changes are made to the settings, and the previous preferences remain in place.
+
+Figure 6: Settings and Preferences Management
+![image](https://github.com/user-attachments/assets/63cbf4fb-b385-47ae-84c3-17601f1471e0)
 
 ---
 
-#### 3.2.7 Access Privacy Settings Use Case
-**Use Case 7: Access Privacy Settings**  
+### 3.2.7 Access Privacy Settings Use Case
+
+**Use Case Name:** Access Privacy Settings  
 **Use Case Number:** UC07  
 **Authors:** Tuğkan  
 **Actors:** Participant, Admin  
-**Overview:** Allows users to manage privacy settings and data sharing preferences.  
-![image](https://github.com/user-attachments/assets/baba9410-db54-4c2f-b0a8-54c4485f9b65)
+**Overview:** Allows users to control privacy settings, manage data sharing preferences, and access options related to data visibility.  
+**Related Use Cases:** UC01 (User Registration and Profile Management)
 
-*Figure 7: Access Privacy Settings*
+#### Typical Flow Description:  
+**Precondition:** User must be logged into the system.  
+1. User navigates to "Privacy Settings" from their profile page.  
+2. System retrieves and displays current privacy settings.  
+3. User chooses preferred settings (e.g., public, private, or limited access).  
+4. The system updates the user's privacy settings in the database.  
+5. Admins can view and adjust privacy settings for any user if necessary.  
+
+**Post-condition:** The user's updated privacy preferences are saved, and future interactions adhere to the new settings.
+
+Figure 7: Access Privacy Settings
+![image](https://github.com/user-attachments/assets/028b30f7-ebae-412e-8b78-13ae769fd605)
 
 ---
 
-#### 3.2.8 Song and Emotion Data Analysis Use Case
-**Use Case 8: Song and Emotion Data Analysis**  
+### 3.2.8 Song and Emotion Data Analysis Use Case
+
+**Use Case Name:** Song and Emotion Data Analysis  
 **Use Case Number:** UC08  
 **Authors:** Tuğkan  
 **Actors:** Admin  
-**Overview:** Provides tools for admins to analyze emotional data trends and generate reports.  
-![image](https://github.com/user-attachments/assets/91378b91-efc0-4df1-9224-f67459d57f38)
-*Figure 8: Song and Emotion Data Analysis*
+**Overview:** Allows administrators to examine combined song and emotion information to understand user behavior and emotional patterns. Admins can create reports or visual representations for decision-making and trend assessment.  
+**Related Use Cases:** UC02 (Emotional Tagging of Songs), UC03 (View Emotional Trends)
+
+#### Typical Flow Description:  
+**Precondition:** The admin must log in to access the analysis dashboard.  
+1. The admin accesses the "Data Analysis Dashboard" through the admin panel.  
+2. The system presents combined emotional information for various songs.  
+3. The admin sorts the data based on specific criteria (e.g., date range, music genre).  
+4. The system displays the insights in visual formats like charts or graphs.  
+
+**Post-condition:** The admin gains insights into emotional trends and user behavior for strategic decision-making.
+
+#### Alternative Flow Description:  
+**Precondition:** The system encounters issues while retrieving aggregated data.  
+1. Admin attempts to access the data analysis dashboard.  
+2. The system notifies the admin of the issue (e.g., "Data unavailable").  
+3. Admin retries or contacts support.  
+
+**Post-condition:** The admin resolves the issue and accesses the dashboard successfully at a later time.
+Figure 8: Song and Emotion Data Analysis
+![image](https://github.com/user-attachments/assets/8d388c4e-861d-4809-9fca-28bcb428e700)
+
+---
 
 
 
