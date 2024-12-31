@@ -7,20 +7,24 @@ Music, as a universal medium of communication, has played a profound role in hum
 This project involves the development of a music survey application that gathers feedback from users about the songs they listen to, aiming to capture the emotional effects these songs evoke. The survey results reveal that users respond to music not only with primary emotions like happiness, sadness, or energy, but with a broader spectrum of emotions shaped by personal experiences. This highlights the multidimensional impact of music on individuals and underscores the need to analyze diverse emotional responses among users.
 
 The next phase of the project involves developing a website and mobile applications to make these survey-based analyses accessible to a wider audience and to enrich user experience. Through these platforms, individuals will be able to experience music from various emotional perspectives and share their musical experiences within a community. This study aims to deepen the understanding of the connection between musical preferences and emotional responses, offering new insights into the psychological impact of music based on extensive data.
+# Group Members
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 
-### Team Members                         
+Name Surname | Student Number | 
+-- | -- | 
+[Begüm Kübra Üleş](https://github.com/begumules) | 201611059 | 
+[Hamza Basil Waheed](https://github.com/Hamza1799) | 201911500 | 
+[Selin Uzunoğlu](https://github.com/selinuzunoglu) | 202011401 |
+[Serhat Yıldız](https://github.com/pato7y) | 202211404 |
+[Samed Tuğkan Çinko ](https://github.com/tugkancinko) | 201811020 | 
+[Taha Emre KARATAŞ](https://github.com/boominn) | 202011025 | 
 
-Kübra Begüm Üleş                         201611059
 
-Samed Tuğkan Çinko                       201811020 
-
-Hamza Basil Waheed                       201911500 
-
-Selin Uzunoğlu                                  202011401
-
-Taha Emre KARATAŞ                        202011025
-
-Serhat Yıldız                                       202211404
+<p></p></body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
@@ -56,6 +60,17 @@ Work Plan
 
 ### Project Design FigmaLinkOfProject:
 [Figma Of Project](https://www.figma.com/design/5Lo0Q6GxEHEMog2CO1Iin0/ceng407project?node-id=2-1194&t=hOEuBxwTTNekag7L-1)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
