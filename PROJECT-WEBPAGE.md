@@ -1,0 +1,1 @@
+https://emotagger.com.tr/
