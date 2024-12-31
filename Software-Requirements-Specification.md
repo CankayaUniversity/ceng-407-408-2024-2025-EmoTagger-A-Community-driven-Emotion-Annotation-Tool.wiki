@@ -191,6 +191,7 @@ The application will require an internet browser for web access. No additional e
 
 #### 3.1.4 Communications Interfaces
 The application will require internet connectivity for data synchronization, but no additional external communication interfaces are necessary.
+
 ---
 ## 3.2 Functional Requirements
 
