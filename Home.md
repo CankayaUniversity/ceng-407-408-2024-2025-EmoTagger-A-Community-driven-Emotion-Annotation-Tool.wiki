@@ -36,7 +36,7 @@ Name Surname | Student Number |
 
 [ProjectDocuments](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/tree/main/Documents)
 
-[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/WorkPlan/Work_Planceng407.xlsx)
+[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Work%20Plan.xlsx)
 
 [Project Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/LiteratureReview/Ceng407literatureReviewupdated.pdf)
 
