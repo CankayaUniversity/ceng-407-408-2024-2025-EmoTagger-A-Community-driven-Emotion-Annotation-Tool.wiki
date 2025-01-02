@@ -108,7 +108,6 @@ The recommendation system leverages crowdsourced emotional tags to offer persona
 Data privacy and security are prioritized, safeguarding user information and fostering trust. Visually appealing elements complement the emotional essence of the project, enhancing the overall user experience. Regular testing and feedback ensure continuous improvement and feature refinement.
 
 Analytics guide optimization efforts, improving recommendations and user satisfaction. The modular design allows for easy integration of future enhancements, ensuring adaptability. Collaboration among all stakeholders drives a cohesive and innovative approach, delivering a platform that deeply connects users with music.
----
 
 ## 2.2 Architecture Design of the Webpage
 
