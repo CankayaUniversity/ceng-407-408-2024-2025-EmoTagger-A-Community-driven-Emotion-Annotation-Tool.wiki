@@ -1,4 +1,4 @@
-[CENG407PROJECTREPORT](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/tree/main/Documents/CENG407PROJECT_REPORT)
+[CENG407PROJECTREPORT](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Project%20Report.pdf)
 
 # Introduction
 
@@ -805,7 +805,7 @@ In conclusion, EmoTagger functions not only as a medium for labeling music based
 - **Figure 35:** Sequence Diagram for Song and Emotion Data Analysis
 
 **Project Plan Link:**  
-[[Project Work Plan on GitHub](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/tree/main/Documents/WorkPlan)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/tree/main/Documents/WorkPlan)
+[[Project Work Plan on GitHub](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Work%20Plan.xlsx)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Work%20Plan.png)
 
 ---
 
