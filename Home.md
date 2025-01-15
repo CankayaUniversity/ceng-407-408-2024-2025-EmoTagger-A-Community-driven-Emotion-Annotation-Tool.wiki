@@ -36,6 +36,7 @@ Name Surname | Student Number |   Github       |
 
 [Project Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Software%20Design%20Document.pdf)
 
+[Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/EMOTAGGER_PRESENTAT%C4%B0ON.pptx)
 
 
 
