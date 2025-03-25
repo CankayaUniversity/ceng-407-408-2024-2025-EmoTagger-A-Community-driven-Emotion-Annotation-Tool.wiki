@@ -1,8 +1,8 @@
-#                      ÇANKAYA UNIVERSITY
+#                     ÇANKAYA UNIVERSITY
 
 #                COMPUTER ENGINEERING DEPARTMENT
 
-#                        CENG 408
+#                       CENG 408
 
 #                  2024-2025 TEST PLAN
 
@@ -36,7 +36,7 @@
 
 1. DETAILED TEST CASES …………………………………………8
 
-**1\. INTRODUCTION**
+# **1\. INTRODUCTION**
 
 **1.1 Version Control**
 
@@ -60,7 +60,7 @@ This test plan includes the testing scope, test strategy, design specifications,
 | ADM | Admin Dashboard |
 | FORM | Form Validation |
 
-**2\. FEATURES TO BE TESTED**
+# **2\. FEATURES TO BE TESTED**
 
 - Graphical User Interface (GUI)
 - Emotion Annotation Module
@@ -71,12 +71,12 @@ This test plan includes the testing scope, test strategy, design specifications,
 - Multi-language Support
 - Navigation Bar
 
-**3\. FEATURES NOT TO BE TESTED**
+# **3\. FEATURES NOT TO BE TESTED**
 
 - External API for music recommendation (handled by third-party)
 - Payment or donation-related systems (not included in current scope)
 
-**4\. ITEM PASS/FAIL CRITERIA**
+# **4\. ITEM PASS/FAIL CRITERIA**
 
 A test case is considered **passed** if the actual output matches the expected output under the given test conditions. It is **failed** if any mismatch, error, or unexpected behavior is observed.
 
@@ -86,12 +86,12 @@ A test case is considered **passed** if the actual output matches the expected o
 - 95% of the test cases passed
 - All high and medium priority test cases passed
 
-**5\. REFERENCES**
+# **5\. REFERENCES**
 
 - EmoTagger_SRS_V1.0, February 2025
 - EmoTagger_SDD_V1.0, February 2025
 
-**6\. TEST DESIGN SPECIFICATIONS**
+# **6\. TEST DESIGN SPECIFICATIONS**
 
 **6.1 Gamification System**
 
@@ -165,7 +165,7 @@ A test case is considered **passed** if the actual output matches the expected o
 | ADM.STATS.01 | View Tagging Stats | High | Access analytics and confirm data chart |
 | ADM.REV_TAGS.01 | Review Tag Logs | Medium | Admin filters and views historical tags |
 
-**7\. DETAILED TEST CASES**
+# **7\. DETAILED TEST CASES**
 
 **7.1 ADM.USR.01**
 
