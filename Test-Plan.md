@@ -1,32 +1,11 @@
-##                     **ÇANKAYA UNIVERSITY**
+#                      ÇANKAYA UNIVERSITY
 
-##                **COMPUTER ENGINEERING DEPARTMENT**
+#                COMPUTER ENGINEERING DEPARTMENT
 
-##                         **CENG 408**
+#                        CENG 408
 
-##                    **2024-2025 TEST PLAN**
-***
+#                  2024-2025 TEST PLAN
 
-
-
-
-**_EmoTagger- A Community Driven Emotion Annotation Tool_**
-
-
-
-**_Kübra Begüm Üleş            201611059_**
-
-**_Hamza Basil Waheed           201911500_**
-
-**_Samed Tuğkan Çinko               201811020_**
-
-**_Selin Uzunoğlu                     202011041_**
-
-**_Serhat Yıldız                     202211404_**
-
-**_Taha Emre KARATAŞ        202011025_**
-
-**Table of Contents**
 
 1. INTRODUCTION…………………………………………………………… 2  
      1.1 Version Control ………………………………………………………2  
