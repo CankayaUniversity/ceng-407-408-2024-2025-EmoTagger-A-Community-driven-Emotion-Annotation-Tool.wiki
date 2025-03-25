@@ -1,12 +1,6 @@
-#                     ÇANKAYA UNIVERSITY
+#  PROJECT TEST PLAN
 
-#                COMPUTER ENGINEERING DEPARTMENT
-
-#                       CENG 408
-
-#                  2024-2025 TEST PLAN
-
-
+# TABLE OF CONTENTS
 1. INTRODUCTION…………………………………………………………… 2  
      1.1 Version Control ………………………………………………………2  
      1.2 Overview ………………………………………………………2  
