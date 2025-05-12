@@ -170,103 +170,125 @@ A test case is considered **passed** if the actual output matches the expected o
 ## 7. DETAILED TEST CASES
 
 ### 7.1 ADM.USR.01
-- **Purpose**: Validate that the admin can deactivate a user account  
-- **Requirements**: Admin User Management  
-- **Priority**: High  
-- **Estimated Time**: 3 minutes  
-- **Setup**: Admin is logged in, test user is active  
-- **Procedure**:  
-  1. Navigate to the User Management section  
-  2. Select a user account  
-  3. Click on 'Deactivate'  
-  4. Attempt to log in with that user's credentials  
-- **Expected Result**: Login fails, user is marked as inactive  
-- **Cleanup**: Reactivate user if needed  
+| Field           | Description                                                                 |
+|----------------|------------------------------------------------------------------------------|
+| **Test ID**     | ADM.USR.01                                                                  |
+| **Purpose**     | Validate that the admin can deactivate a user account                       |
+| **Requirements**| Admin User Management                                                       |
+| **Priority**    | High                                                                         |
+| **Estimated Time** | 3 minutes                                                               |
+| **Setup**       | Admin is logged in, test user is active                                     |
+| **Procedure**   | Navigate to User Management → Select user → Click 'Deactivate' → Try login  |
+| **Expected Result** | Login fails, user is marked as inactive                                 |
+| **Cleanup**     | Reactivate user if needed                                                   |
+
+---
 
 ### 7.2 GUI.MUSIC_BTN.01
-- **Purpose**: Verify music player buttons work correctly  
-- **Requirements**: Music Playback  
-- **Priority**: High  
-- **Estimated Time**: 3 minutes  
-- **Procedure**:  
-  1. Click 'Play' and verify audio starts  
-  2. Click 'Pause' and verify audio stops  
-  3. Click 'Next' to skip song  
-  4. Click 'Previous' to return to previous song  
-- **Expected Result**: Music controls respond accordingly  
-- **Cleanup**: None  
+| Field           | Description                                                           |
+|----------------|------------------------------------------------------------------------|
+| **Test ID**     | GUI.MUSIC_BTN.01                                                      |
+| **Purpose**     | Verify music player buttons work correctly                            |
+| **Requirements**| Music Playback                                                        |
+| **Priority**    | High                                                                   |
+| **Estimated Time** | 3 minutes                                                         |
+| **Procedure**   | Play → Pause → Next → Previous                                        |
+| **Expected Result** | Music controls respond accordingly                                |
+| **Cleanup**     | None                                                                   |
+
+---
 
 ### 7.3 GAM.LBD.01
-- **Purpose**: Ensure leaderboard updates based on user activity  
-- **Requirements**: Gamification - Leaderboard  
-- **Priority**: Medium  
-- **Estimated Time**: 3 minutes  
-- **Procedure**:  
-  1. User A performs more tags than User B  
-  2. Go to leaderboard page  
-- **Expected Result**: User A is ranked higher than User B  
-- **Cleanup**: None  
+| Field           | Description                                                             |
+|----------------|--------------------------------------------------------------------------|
+| **Test ID**     | GAM.LBD.01                                                              |
+| **Purpose**     | Ensure leaderboard updates based on user activity                       |
+| **Requirements**| Gamification - Leaderboard                                              |
+| **Priority**    | Medium                                                                   |
+| **Estimated Time** | 3 minutes                                                           |
+| **Procedure**   | User A tags more than User B → View leaderboard                         |
+| **Expected Result** | User A is ranked higher than User B                                 |
+| **Cleanup**     | None                                                                     |
+
+---
 
 ### 7.4 GUI.STRT_BTN.01
-- **Purpose**: Verify that the tagging interface appears when 'Start Tagging' is clicked  
-- **Priority**: High  
-- **Estimated Time**: 2 minutes  
-- **Setup**: User is logged in and on the homepage  
-- **Procedure**:  
-  1. Click 'Start Tagging'  
-  2. Verify tagging panel appears  
-- **Expected Result**: Emotion tagging panel appears successfully  
-- **Cleanup**: Return to homepage  
+| Field           | Description                                                          |
+|----------------|-----------------------------------------------------------------------|
+| **Test ID**     | GUI.STRT_BTN.01                                                     |
+| **Purpose**     | Verify that the tagging interface appears when 'Start Tagging' is clicked |
+| **Priority**    | High                                                                  |
+| **Estimated Time** | 2 minutes                                                        |
+| **Setup**       | User is logged in and on the homepage                                |
+| **Procedure**   | Click 'Start Tagging' → Verify tagging panel appears                 |
+| **Expected Result** | Emotion tagging panel appears successfully                       |
+| **Cleanup**     | Return to homepage                                                    |
+
+---
 
 ### 7.5 FORM.REG.01
-- **Purpose**: Validate that empty registration form returns proper errors  
-- **Priority**: High  
-- **Estimated Time**: 2 minutes  
-- **Procedure**:  
-  1. Leave all fields blank  
-  2. Click 'Register'  
-- **Expected Result**: Error messages are displayed  
-- **Cleanup**: Refresh form  
+| Field           | Description                                                     |
+|----------------|------------------------------------------------------------------|
+| **Test ID**     | FORM.REG.01                                                     |
+| **Purpose**     | Validate that empty registration form returns proper errors     |
+| **Priority**    | High                                                             |
+| **Estimated Time** | 2 minutes                                                   |
+| **Procedure**   | Leave all fields blank → Click 'Register'                       |
+| **Expected Result** | Error messages are displayed                               |
+| **Cleanup**     | Refresh form                                                    |
 
-### 7.6 ADM.EXPORT.01
-- **Purpose**: Verify admin can export data to CSV  
-- **Priority**: High  
-- **Estimated Time**: 3 minutes  
-- **Procedure**:  
-  1. Open Admin Dashboard  
-  2. Click 'Export CSV'  
-- **Expected Result**: File download is triggered  
-- **Cleanup**: Delete test file if needed  
+---
+
+### 7.6 ADM.EXPORT.01 *(Not Implemented – Optional)*
+| Field           | Description                                                   |
+|----------------|---------------------------------------------------------------|
+| **Test ID**     | ADM.EXPORT.01                                                |
+| **Purpose**     | Verify admin can export data to CSV                          |
+| **Priority**    | High                                                          |
+| **Estimated Time** | 3 minutes                                                |
+| **Procedure**   | Admin Dashboard → Click 'Export CSV'                         |
+| **Expected Result** | File download is triggered                              |
+| **Cleanup**     | Delete test file if needed                                   |
+
+---
 
 ### 7.7 GEN.POINTS.01
-- **Purpose**: Verify user earns points when tagging music  
-- **Priority**: High  
-- **Estimated Time**: 2 minutes  
-- **Procedure**:  
-  1. Tag a song  
-  2. Check user profile or database  
-- **Expected Result**: Points increased  
-- **Cleanup**: Reset points if needed  
+| Field           | Description                                                  |
+|----------------|--------------------------------------------------------------|
+| **Test ID**     | GEN.POINTS.01                                                |
+| **Purpose**     | Verify user earns points when tagging music                 |
+| **Priority**    | High                                                         |
+| **Estimated Time** | 2 minutes                                               |
+| **Procedure**   | Tag a song → Check profile or database                      |
+| **Expected Result** | Points increased                                       |
+| **Cleanup**     | Reset points if needed                                      |
+
+---
 
 ### 7.8 GEN.LEADERBOARD.01
-- **Purpose**: Confirm leaderboard ranks users correctly  
-- **Priority**: Medium  
-- **Estimated Time**: 3 minutes  
-- **Procedure**:  
-  1. Multiple users with different tag counts  
-  2. View leaderboard  
-- **Expected Result**: Higher tag count = higher rank  
-- **Cleanup**: None  
+| Field           | Description                                                 |
+|----------------|-------------------------------------------------------------|
+| **Test ID**     | GEN.LEADERBOARD.01                                         |
+| **Purpose**     | Confirm leaderboard ranks users correctly                  |
+| **Priority**    | Medium                                                      |
+| **Estimated Time** | 3 minutes                                              |
+| **Procedure**   | Users tag varying amounts → View leaderboard               |
+| **Expected Result** | Higher tag count = higher rank                         |
+| **Cleanup**     | None                                                        |
+
+---
 
 ### 7.9 ADM.PANEL.01
-- **Purpose**: Ensure admin can access all panel sections  
-- **Priority**: High  
-- **Estimated Time**: 2 minutes  
-- **Procedure**:  
-  1. Log in as admin  
-  2. Navigate through Admin Panel options  
-- **Expected Result**: No error, all views accessible  
-- **Cleanup**: Logout  
+| Field           | Description                                                         |
+|----------------|----------------------------------------------------------------------|
+| **Test ID**     | ADM.PANEL.01                                                        |
+| **Purpose**     | Ensure admin can access all panel sections                          |
+| **Priority**    | High                                                                 |
+| **Estimated Time** | 2 minutes                                                       |
+| **Procedure**   | Log in as admin → Navigate through Dashboard, Users, Musics         |
+| **Expected Result** | All views accessible with no errors                            |
+| **Cleanup**     | Logout                                                               |
+
 
 
 
