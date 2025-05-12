@@ -38,7 +38,7 @@ Name Surname | Student Number |   Github       |
 
 [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/EmoTagger_TestPlan.Final.pdf)
 
-[EmotaggerUserManual](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/EmoTagger%20Music%20Platform%20User%20Manual.pdf)
+[Emotagger User Manual](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/EmoTagger%20Music%20Platform%20User%20Manual.pdf)
 
 
 
