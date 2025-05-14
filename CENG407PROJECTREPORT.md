@@ -2,9 +2,9 @@
 
 # Introduction
 
-The EmoTagger system is an innovative approach designed to investigate the deep connection between music and human emotions. By addressing the various emotional responses showed up by music, the platform serves as a community-based emotion tagging tool that uses crowdsourcing to create a wide data set of emotion labels for over 10,000 songs. Because of the complexity of human emotional expression and differences in musical interpretation, EmoTagger will be an innovative tool for understanding how music affects emotional well-being among different individuals and cultures, also it will be like a 3rd eye as of AI that will be able to decide the genre of music and tag music after listening it so that it will help us to gather data in cheaper way.
+The EmoTagger system is an innovative approach designed to investigate the deep connection between music and human emotions. By addressing the various emotional responses showed up by music, the platform serves as a community-based emotion tagging tool that uses crowdsourcing to create a wide data set of emotion labels for over 100 songs. Because of the complexity of human emotional expression and differences in musical interpretation, EmoTagger will be an innovative tool for understanding how music affects emotional well-being among different individuals and cultures, also it will be like a 3rd eye as of AI that will be able to decide the genre of music and tag music after listening it so that it will help us to gather data in cheaper way.
 
-The system uses advance data collection techniques and AI-based analysis to classify songs according to emotional responses such as "Joyful," "Melancholic," and "Vibrant." EmoTagger allows users to tag music tracks, explore emotional patterns, and interact with customized music suggestions via web platform. Containing gamification elements such as points, badges, and leaderboards will encourage users to stay engaged and stimulate community participation. This approach allows the system to generate high quality data while maintaining user focus. The foundation of EmoTagger is established in a detailed Software Requirements Specification (SRS) and Software Design Document (SDD). These documents serve as an important resource for developers and stakeholders, providing clarity and uniformity throughout the project lifecycle.
+The system uses advance data collection techniques and AI-based analysis to classify songs according to emotional responses such as "Joyful," "Melancholic," and "Vibrant." EmoTagger allows users to tag music tracks, explore emotional patterns, and interact with customized music suggestions via web platform. Containing  leaderboards which will encourage users to stay engaged and stimulate community participation. This approach allows the system to generate high quality data while maintaining user focus. The foundation of EmoTagger is established in a detailed Software Requirements Specification (SRS) and Software Design Document (SDD). These documents serve as an important resource for developers and stakeholders, providing clarity and uniformity throughout the project lifecycle.
 
 EmoTagger has direct benefits for music enthusiasts and scholars, but also for music therapy, psychological research, AI-powered music suggestion systems and AI as 3rd eye for tagging musics or any kind of metadata in the future if it can be transform into a framework. By providing deeper insight into the emotional effects of music, the system sets a new standard for innovation at the intersection of technology, music, and emotional discovery.
 
@@ -78,7 +78,7 @@ Crowdsourcing in music annotation allows us to efficiently gather emotional labe
 <p><strong>Personalized Music Recommendation Engine:</strong> Based on users' emotional responses, the app will offer tailored music recommendations. For instance, if a user frequently tags songs as "Energetic" or "Happy," the system will recommend more upbeat tracks that align with these emotions. Conversely, if the user selects "Calm" or "Reflective," they will receive suggestions for more introspective or soothing music. The recommendation engine adapts over time, becoming increasingly personalized as it learns from users' ongoing feedback.</p>
 </li>
 <li>
-<p><strong>Community and Social Features:</strong> To foster a sense of community, the app includes social features where users can connect with friends, share emotional responses, compare profiles, and join discussions on how music influences emotions. Features like shared playlists or collaborative surveys, where users create and share music lists focused on specific emotions (e.g., "Relaxing Tunes" or "Energetic Beats"), add an interactive and social aspect to the platform, enhancing user engagement.</p>
+<p><strong>Community and Social Features:</strong> To foster a sense of community, the app includes social features where users can connect with friends, share emotional response. Features like playlists, where users create and share music lists focused on specific emotions (e.g., "Relaxing Tunes" or "Energetic Beats"), add an interactive and social aspect to the platform, enhancing user engagement.</p>
 </li>
 <li>
 <p><strong>Privacy and Data Security:</strong> Given the sensitivity of emotional and personal data, robust security measures are implemented. The application will comply with data privacy regulations (e.g., GDPR), ensuring responsible data handling practices. Users have control over their data and may delete their accounts if desired.</p>
@@ -486,7 +486,7 @@ EmoTagger needs to adhere to data security best practices to safeguard user data
 ## 1.1 INTRODUCTION
 
 ### 1.1.1 Purpose
-This document aims to delineate the plan for creating a web application that allows users to tag music files according to their emotional effect. This initiative utilizes crowdsourcing to collect a wide variety of interpretations related to the emotional aspects of music, thereby producing a thorough dataset that illustrates how various listeners emotionally react to identical music pieces. We aim to create a dataset containing 10,000 labeled music files that reflect a broad range of emotional responses from users.
+This document aims to delineate the plan for creating a web application that allows users to tag music files according to their emotional effect. This initiative utilizes crowdsourcing to collect a wide variety of interpretations related to the emotional aspects of music, thereby producing a thorough dataset that illustrates how various listeners emotionally react to identical music pieces. We aim to create a dataset containing over 100  labeled music files that reflect a broad range of emotional responses from users.
 
 To sustain elevated user engagement, the app will integrate gamification features like points, badges, and tiers. These attributes seek to enhance the labeling experience, making it more enjoyable and fulfilling, thus promoting active involvement. Users can monitor their progress, participate in challenges, and see their standings on leaderboards, adding a competitive and enjoyable element to the experience. This strategy aims to promote ongoing involvement, aiding the project's objective of collecting a comprehensive and precise array of emotion-driven music labels.
 
@@ -558,17 +558,6 @@ XML (Extensible Markup Language) | A markup language utilized for organizing dat
 </body>
 </html>
 
-
-
-
-
-
-
-
-
-
-Here's the formatted version of your content:
-
 ---
 
 ### 1.4 Overview of the Document
@@ -585,7 +574,7 @@ Gamification elements are thoughtfully integrated into the platform to keep user
 
 The project aims to develop a user experience that is both intuitive and emotionally captivating. A user-focused design guarantees that the platform is easy to use, accessible, and customized to meet user requirements. Featuring a simple, minimalist design, users can effortlessly explore functionalities like search, filtering, and emotional tagging, creating interactions that are both smooth and significant.
 
-The recommendation system utilizes crowdsourced emotional labels to provide tailored song recommendations. The backend structure effectively manages a database of 10,000 songs and can expand to support future development. Responsive design guarantees the best usability on all devices, whereas real-time functionalities such as instant playback and tagging boost user engagement.
+The recommendation system utilizes crowdsourced emotional labels to provide tailored song recommendations. The backend structure effectively manages a database of over 100 songs and can expand to support future development. Responsive design guarantees the best usability on all devices, whereas real-time functionalities such as instant playback and tagging boost user engagement.
 
 Data privacy and security are emphasized, protecting user information and building trust. Aesthetically pleasing features enhance the emotional core of the project, improving the overall user experience. Ongoing testing and feedback support continuous enhancement and feature optimization.
 
@@ -786,8 +775,324 @@ Data storage systems must efficiently handle growth, retrieving information prom
 In essence, scalability ensures that the website can grow, meet increasing demands, and maintain a consistent user experience as it expands.
 
 ---
+### 4. Test Plan And Result
 
-### 4. Conclusion
+#  PROJECT TEST PLAN
+
+## TABLE OF CONTENTS
+
+1. [Introduction](#1-introduction)  
+2. [Features to be Tested](#2-features-to-be-tested)  
+3. [Features Not to be Tested](#3-features-not-to-be-tested)  
+4. [Item Pass/Fail Criteria](#4-item-passfail-criteria)  
+5. [References](#5-references)  
+6. [Test Design Specifications](#6-test-design-specifications)  
+7. [Detailed Test Cases](#7-detailed-test-cases)  
+
+---
+
+## 4.1. INTRODUCTION
+
+### 4.1.1 Version Control
+
+| Version | Description of Changes | Date |
+|--------|-------------------------|------|
+| 1.0    | First Version           | March 2025 |
+
+### 4.1.2 Overview
+
+This document defines the test plan for the EmoTagger web application. The project is a crowdsourced emotion tagging platform that allows users to listen to music and tag the emotions they experience. It includes a gamified interface, community engagement features, and an analytics dashboard for data tracking.
+
+### 4.1.3 Scope
+
+This test plan includes the testing scope, test strategy, design specifications, pass/fail criteria, detailed test cases, and schedule for GUI, admin panel, user interaction forms, and feedback system.
+
+### 4.1.4 Terminology
+
+| Acronym | Definition |
+|---------|------------|
+| GUI     | Graphical User Interface |
+| ADM     | Admin Dashboard |
+| FORM    | Form Validation |
+
+---
+
+## 4.2. FEATURES TO BE TESTED
+
+- Graphical User Interface (GUI)
+- Emotion Annotation Module
+- Gamification System
+- Admin Dashboard
+- Form Validation
+- Music Player Controls
+- Navigation Bar
+- Point-Based Leaderboard
+- Admin Panel Navigation
+- CSV export functionality
+
+---
+
+## 4.3. FEATURES NOT TO BE TESTED
+
+- External API for music recommendation (handled by third-party)
+- Payment or donation-related systems
+- Badge system
+- Multi-Language Support
+
+---
+
+## 4.4. ITEM PASS/FAIL CRITERIA
+
+A test case is considered **passed** if the actual output matches the expected output under the given test conditions. It is **failed** if any mismatch, error, or unexpected behavior is observed.
+
+### 4.4.1 Exit Criteria
+
+- 100% of the test cases are executed
+- 95% of the test cases passed
+- All high and medium priority test cases passed
+
+---
+
+## 4.5. REFERENCES
+
+- EmoTagger_SRS_V1.0 – February 2025
+- EmoTagger_SDD_V1.0 – February 2025
+
+---
+
+## 4.6. TEST DESIGN SPECIFICATIONS
+
+### 4.6.1 Gamification System
+
+#### 4.6.1.1 Subfeatures
+- Earn Points for Tagging (GAM.POINTS)
+- Display Leaderboard (GAM.LBD)
+
+#### 4.6.1.2 Test Cases
+
+| TC ID          | Requirement       | Priority | Scenario Description                                |
+|----------------|-------------------|----------|-----------------------------------------------------|
+| GAM.POINTS.01  | Tag Counting      | High     | User tags 1 song, verify point increment            |
+| GAM.LBD.01     | Leaderboard Display | Medium  | Leaderboard shows user’s rank after tagging         |
+
+### 4.6.2 Form Validation
+
+#### 4.6.2.1 Subfeatures
+- Registration Form (FORM.REG)
+- Login Form (FORM.LOGIN)
+- Empty and Invalid Fields (FORM.INVALID)
+
+#### 4.6.2.2 Test Cases
+
+| TC ID           | Requirement       | Priority | Scenario Description                               |
+|-----------------|-------------------|----------|----------------------------------------------------|
+| FORM.REG.01     | Required Fields   | High     | Submit form with empty fields, errors displayed    |
+| FORM.REG.02     | Email Format      | Medium   | Enter invalid email, system rejects input          |
+| FORM.LOGIN.01   | Wrong Credentials | High     | Login with wrong password, error shown             |
+| FORM.INVALID.01 | Prevent Double Submit | Medium | Double-click submit sends only one request         |
+
+
+
+### 4.6.3 Graphical User Interface (GUI)
+
+#### 6.3.1 Subfeatures
+- Start Tagging (GUI.STRT_BTN)
+- Submit Emotion (GUI.SUB_BTN)
+- View Profile (GUI.PROF_BTN)
+- Music Player Controls (GUI.MUSIC_BTN)
+- Navigation Bar (GUI.NAV)
+
+#### 4.6.3.2 Test Cases
+
+| TC ID            | Requirement           | Priority | Scenario Description                              | Status |
+|------------------|-----------------------|----------|---------------------------------------------------|--------|
+| GUI.STRT_BTN.01  | Start Tagging Page    | High     | Open homepage, click "Start Tagging" button       | Pass   |
+| GUI.SUB_BTN.01   | Submit Emotion Tag    | High     | Select emotion and click submit while listening   | Pass   |
+| GUI.MUSIC_BTN.01 | Music Playback        | High     | Play, pause, skip, and return music controls      | Pass   |
+| GUI.NAV.01       | Navigation Function   | High     | Click each nav bar item and verify redirection    | Pass   |
+
+---
+
+### 4.6.4 Admin Panel
+
+#### 4.6.4.1 Subfeatures
+- User Management (ADM.USR)
+- View Statistics (ADM.STATS)
+- Review Tag Logs (ADM.REV_TAGS)
+
+#### 4.6.4.2 Test Cases
+
+| TC ID              | Requirement         | Priority | Scenario Description                            | Status |
+|--------------------|---------------------|----------|--------------------------------------------------|--------|
+| ADM.USR.01         | Deactivate Account  | High     | Admin disables user and test login fails         | Pass   |
+| ADM.STATS.01       | View Tagging Stats  | High     | Access analytics and confirm data chart          | Pass   |
+| ADM.REV_TAGS.01    | Review Tag Logs     | Medium   | Admin filters and views historical tags          | Pass   |
+
+---
+
+### 4.6.5 General Features
+
+#### 4.6.5.1 Subfeatures
+- Point System (GEN.POINTS.01)
+- Leaderboard Display (GEN.LEADERBOARD.01)
+
+#### 4.6.5.2 Test Cases
+
+| TC ID                  | Requirement        | Priority | Scenario Description                          | Status |
+|------------------------|--------------------|----------|-----------------------------------------------|--------|
+| GEN.POINTS.01          | Tagging, Point Rule| High     | Tag a music and verify points increase        | Pass   |
+| GEN.LEADERBOARD.01     | Leaderboard View   | Medium   | Check if users are ranked based on points     | Pass   |
+
+---
+
+## 4.7. DETAILED TEST CASES
+
+### .4.7.1 ADM.USR.01
+| Field           | Description                                                                 |
+|----------------|------------------------------------------------------------------------------|
+| **Test ID**     | ADM.USR.01                                                                  |
+| **Purpose**     | Validate that the admin can deactivate a user account                       |
+| **Requirements**| Admin User Management                                                       |
+| **Priority**    | High                                                                         |
+| **Estimated Time** | 3 minutes                                                               |
+| **Setup**       | Admin is logged in, test user is active                                     |
+| **Procedure**   | Navigate to User Management → Select user → Click 'Deactivate' → Try login  |
+| **Expected Result** | Login fails, user is marked as inactive                                 |
+| **Cleanup**     | Reactivate user if needed                                                   |
+
+---
+
+### 4.7.2 GUI.MUSIC_BTN.01
+| Field           | Description                                                           |
+|----------------|------------------------------------------------------------------------|
+| **Test ID**     | GUI.MUSIC_BTN.01                                                      |
+| **Purpose**     | Verify music player buttons work correctly                            |
+| **Requirements**| Music Playback                                                        |
+| **Priority**    | High                                                                   |
+| **Estimated Time** | 3 minutes                                                         |
+| **Procedure**   | Play → Pause → Next → Previous                                        |
+| **Expected Result** | Music controls respond accordingly                                |
+| **Cleanup**     | None                                                                   |
+
+---
+
+### 4.7.3 GAM.LBD.01
+| Field           | Description                                                             |
+|----------------|--------------------------------------------------------------------------|
+| **Test ID**     | GAM.LBD.01                                                              |
+| **Purpose**     | Ensure leaderboard updates based on user activity                       |
+| **Requirements**| Gamification - Leaderboard                                              |
+| **Priority**    | Medium                                                                   |
+| **Estimated Time** | 3 minutes                                                           |
+| **Procedure**   | User A tags more than User B → View leaderboard                         |
+| **Expected Result** | User A is ranked higher than User B                                 |
+| **Cleanup**     | None                                                                     |
+
+---
+
+### .4.7.4 GUI.STRT_BTN.01
+| Field           | Description                                                          |
+|----------------|-----------------------------------------------------------------------|
+| **Test ID**     | GUI.STRT_BTN.01                                                     |
+| **Purpose**     | Verify that the tagging interface appears when 'Start Tagging' is clicked |
+| **Priority**    | High                                                                  |
+| **Estimated Time** | 2 minutes                                                        |
+| **Setup**       | User is logged in and on the homepage                                |
+| **Procedure**   | Click 'Start Tagging' → Verify tagging panel appears                 |
+| **Expected Result** | Emotion tagging panel appears successfully                       |
+| **Cleanup**     | Return to homepage                                                    |
+
+---
+
+### 4.7.5 FORM.REG.01
+| Field           | Description                                                     |
+|----------------|------------------------------------------------------------------|
+| **Test ID**     | FORM.REG.01                                                     |
+| **Purpose**     | Validate that empty registration form returns proper errors     |
+| **Priority**    | High                                                             |
+| **Estimated Time** | 2 minutes                                                   |
+| **Procedure**   | Leave all fields blank → Click 'Register'                       |
+| **Expected Result** | Error messages are displayed                               |
+| **Cleanup**     | Refresh form                                                    |
+
+---
+
+### 4.7.6 ADM.EXPORT.01 *(Not Implemented – Optional)*
+| Field           | Description                                                   |
+|----------------|---------------------------------------------------------------|
+| **Test ID**     | ADM.EXPORT.01                                                |
+| **Purpose**     | Verify admin can export data to CSV                          |
+| **Priority**    | High                                                          |
+| **Estimated Time** | 3 minutes                                                |
+| **Procedure**   | Admin Dashboard → Click 'Export CSV'                         |
+| **Expected Result** | File download is triggered                              |
+| **Cleanup**     | Delete test file if needed                                   |
+
+---
+
+### 4.7.7 GEN.POINTS.01
+| Field           | Description                                                  |
+|----------------|--------------------------------------------------------------|
+| **Test ID**     | GEN.POINTS.01                                                |
+| **Purpose**     | Verify user earns points when tagging music                 |
+| **Priority**    | High                                                         |
+| **Estimated Time** | 2 minutes                                               |
+| **Procedure**   | Tag a song → Check profile or database                      |
+| **Expected Result** | Points increased                                       |
+| **Cleanup**     | Reset points if needed                                      |
+
+---
+
+### 4.7.8 GEN.LEADERBOARD.01
+| Field           | Description                                                 |
+|----------------|-------------------------------------------------------------|
+| **Test ID**     | GEN.LEADERBOARD.01                                         |
+| **Purpose**     | Confirm leaderboard ranks users correctly                  |
+| **Priority**    | Medium                                                      |
+| **Estimated Time** | 3 minutes                                              |
+| **Procedure**   | Users tag varying amounts → View leaderboard               |
+| **Expected Result** | Higher tag count = higher rank                         |
+| **Cleanup**     | None                                                        |
+
+---
+
+### 4.7.9 ADM.PANEL.01
+| Field           | Description                                                         |
+|----------------|----------------------------------------------------------------------|
+| **Test ID**     | ADM.PANEL.01                                                        |
+| **Purpose**     | Ensure admin can access all panel sections                          |
+| **Priority**    | High                                                                 |
+| **Estimated Time** | 2 minutes                                                       |
+| **Procedure**   | Log in as admin → Navigate through Dashboard, Users, Musics         |
+| **Expected Result** | All views accessible with no errors                            |
+| **Cleanup**     | Logout                                                               |
+
+
+
+
+### TEST RESULTS
+
+| TC ID              | Feature/Subfeature   | Priority | Description                                                  | Result |
+|--------------------|----------------------|----------|--------------------------------------------------------------|--------|
+| GAM.POINTS.01      | Tag Counting         | High     | User tags 1 song, verify point increment                    | Pass   |
+| GAM.LBD.01         | Leaderboard Display  | Medium   | Leaderboard shows user’s rank after tagging                 | Pass   |
+| FORM.REG.01        | Required Fields      | High     | Submit registration form with empty fields, error messages appear | Pass   |
+| FORM.REG.02        | Email Format Check   | Medium   | Enter invalid email, system rejects input                   | Pass   |
+| FORM.LOGIN.01      | Wrong Credentials    | High     | Try to login with wrong password, system displays error     | Pass   |
+| FORM.INVALID.01    | Prevent Double Submit| Medium   | Rapid double-click on submit only sends one request         | Pass   |
+| GUI.STRT_BTN.01    | Start Tagging Page   | High     | Open homepage, click 'Start Tagging' button                 | Pass   |
+| GUI.SUB_BTN.01     | Submit Emotion Tag   | High     | Select emotion and click submit while listening             | Pass   |
+| GUI.MUSIC_BTN.01   | Music Playback       | High     | Play, pause, skip, and return music controls                | Pass   |
+| GUI.NAV.01         | Navigation Function  | High     | Click each nav bar item and verify redirection              | Pass   |
+| ADM.USR.01         | Deactivate Account   | High     | Admin disables user and test login fails                    | Pass   |
+| ADM.STATS.01       | View Tagging Stats   | High     | Access analytics and confirm data chart                     | Pass   |
+| ADM.REV_TAGS.01    | Review Tag Logs      | Medium   | Admin filters and views historical tags                     | Pass   |
+| GEN.POINTS.01      | Point System         | High     | Tag a music and verify points increase                      | Pass   |
+| GEN.LEADERBOARD.01 | Leaderboard View     | Medium   | Check if users are ranked based on points                   | Pass   |
+| ADM.PANEL.01       | Admin Navigation     | High     | Admin can access Dashboard, Users, Musics                   | Pass   |
+
+
+### 5. Conclusion
 
 The EmoTagger project is an inventive community-based method for understanding emotional bonds people establish with music. Using crowdsourcing and gamification, the platform effectively collects emotional data from diverse user groups, resulting in a strong and culturally varied dataset. The integration of AI-driven analytics ensures that the collected data is efficiently processed and utilized to enhance user experiences through personalized music recommendations and emotional trend analysis.
 
@@ -799,7 +1104,7 @@ In conclusion, EmoTagger functions not only as a medium for labeling music based
 
 ---
 
-### 5. Project Work Plan
+### 6. Project Work Plan
 ![image](https://github.com/user-attachments/assets/aef264d8-c42a-470a-8f0d-918d2ef86837)
 
 - **Figure 35:** Sequence Diagram for Song and Emotion Data Analysis
@@ -809,7 +1114,7 @@ In conclusion, EmoTagger functions not only as a medium for labeling music based
 
 ---
 
-### 6. References
+### 7. References
 
 1. K. Beck et al., "Manifesto for Agile Software Development," Agile Alliance, 2001. [Online]. Available: https://agilemanifesto.org/
 
