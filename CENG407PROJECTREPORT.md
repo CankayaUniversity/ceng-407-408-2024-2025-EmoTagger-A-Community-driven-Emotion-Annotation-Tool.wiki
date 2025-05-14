@@ -603,37 +603,36 @@ The design of the webpage’s structure aims to offer an effective and smooth us
 
 ---
 
-#### 3.1.1 User Interface
-![Home Page](https://github.com/user-attachments/assets/7030ec06-e1ad-4c3e-a4e7-7d84b095b0c2)
-- **Figure 10:** Home Page of User Interface
+### 3.1.1 User Interface
 
-![Login Page](https://github.com/user-attachments/assets/4f330ca9-e063-4f56-bc5c-6b021566b368)
-- **Figure 11:** Login Page of User Interface
+![HomePage of User Interface](https://github.com/user-attachments/assets/570df2cf-6971-4df1-b8d6-3b8c6f059d34) 
+*Figure 10: HomePage of User Interface*
 
-![Register Page](https://github.com/user-attachments/assets/3411bfe7-167b-429d-9e48-158dac70f507)
-- **Figure 12:** Register Page of User Interface
+![Login Page of User Interface](https://github.com/user-attachments/assets/98d47296-8b10-453c-bfa0-bede32577d30)
+ *Figure 11: Login Page of User Interface*
 
-![Home Page 2](https://github.com/user-attachments/assets/10450efb-c1ac-4bec-a28b-451a5e217b01)
-- **Figure 13:** Home Page 2 of User Interface
+![Register Page of User Interface](https://github.com/user-attachments/assets/ec5e7442-a55c-422b-9ecd-868ce07d98ee)  
+*Figure 12: Register Page of User Interface*
 
-![Profile Page](https://github.com/user-attachments/assets/a841bbe7-4b9f-40b0-996d-9211f1fa3dc1)
-- **Figure 14:** Profile Page of User Interface
+![Home Page 2 of User Interface](https://github.com/user-attachments/assets/916b0878-7257-429f-bcbf-98e99678895b)
+*Figure 13: Home Page 2 of User Interface*
 
-![Settings Page](https://github.com/user-attachments/assets/4387f1c6-b5ba-4b5a-bc3c-11285066302e)
-- **Figure 15:** Settings Page of User Interface
+![Profile Page of User Interface](https://github.com/user-attachments/assets/227c6298-6598-4e52-8d49-5254ec945a08)  
+*Figure 14: Profile Page of User Interface*
 
-![Community Page](https://github.com/user-attachments/assets/4387f1c6-b5ba-4b5a-bc3c-11285066302e)
-- **Figure 16:** Community Page of User Interface
+![Settings Page of User Interface](https://github.com/user-attachments/assets/460289c7-a8e8-402f-8100-0949c11ccfa9)  
+*Figure 15: Settings Page of User Interface*
 
-![Listening Page](https://github.com/user-attachments/assets/6137c19f-0ca3-4d4b-8f81-81558556c8dd)
-- **Figure 17:** Listening Page of User Interface
+![Listening Page User Interface](https://github.com/user-attachments/assets/6ac15a09-b143-4cb7-bc21-a66810a899a3)  
+*Figure 16: Community Page of User Interface*
 
----
+![Community Page of User Interface](https://github.com/user-attachments/assets/6cbfed8e-8018-4739-a739-823abc619509)  
+*Figure 17: Community Page of User Interface*
 
-#### 3.1.2 Admin Interface
-![Admin Interface](https://github.com/user-attachments/assets/11d56b93-fb60-4465-ab7a-610a9c83e77b)
-- **Figure 18:** Admin Page Interface
+### 3.1.2 Admin Interface
 
+![Admin Page Interface](https://github.com/user-attachments/assets/a82d3f46-e9b4-45f4-8bf0-3349edda6d65)  
+*Figure 18: Admin Page Interface*
 ---
 
 #### 3.2 Decomposition Description
