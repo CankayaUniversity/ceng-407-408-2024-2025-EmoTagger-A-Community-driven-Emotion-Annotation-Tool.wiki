@@ -4,7 +4,7 @@
 
 ### 1.1 Purpose
 
-The purpose of this document is to outline the design for developing a web application where users label music files based on their emotional impact. This project leverages crowdsourcing to gather a diverse range of interpretations regarding the emotional content of music, ultimately creating a comprehensive dataset that reflects how different listeners respond emotionally to the same pieces of music. Our goal is to compile a dataset of 10,000 labeled music files, representing a wide spectrum of emotional reactions from users.
+The purpose of this document is to outline the design for developing a web application where users label music files based on their emotional impact. This project leverages crowdsourcing to gather a diverse range of interpretations regarding the emotional content of music, ultimately creating a comprehensive dataset that reflects how different listeners respond emotionally to the same pieces of music. Our goal is to compile a dataset of over 100 labeled music files, representing a wide spectrum of emotional reactions from users.
 
 To maintain high levels of user engagement, the application will incorporate gamification elements such as points, badges, and levels. These features aim to make the labeling process more enjoyable and rewarding, encouraging active participation. Users will be able to track their progress, join challenges, and view their rankings on leaderboards, introducing a competitive and entertaining aspect to the experience. This approach is designed to foster sustained engagement, contributing to the project's goal of gathering an extensive and accurate set of emotion-based music labels.
 
@@ -103,7 +103,7 @@ The app not only facilitates personal exploration and discovery but also contrib
 
 The project focuses on creating an intuitive and emotionally engaging user experience. A user-centered design ensures the platform is simple, accessible, and tailored to user needs. With a clean, minimalist interface, users can easily navigate features such as search, filtering, and emotional tagging, making interactions seamless and meaningful.
 
-The recommendation system leverages crowdsourced emotional tags to offer personalized song suggestions. The backend architecture efficiently supports a database of 10,000 songs and scales to accommodate future growth. Responsive design ensures optimal usability across all devices, while real-time features like instant playback and tagging enhance engagement.
+The recommendation system leverages crowdsourced emotional tags to offer personalized song suggestions. The backend architecture efficiently supports a database of over 100 songs and scales to accommodate future growth. Responsive design ensures optimal usability across all devices, while real-time features like instant playback and tagging enhance engagement.
 
 Data privacy and security are prioritized, safeguarding user information and fostering trust. Visually appealing elements complement the emotional essence of the project, enhancing the overall user experience. Regular testing and feedback ensure continuous improvement and feature refinement.
 
@@ -133,33 +133,33 @@ APIs connect these layers, facilitating smooth communication and ensuring modula
 
 ### 3.1.1 User Interface
 
-![HomePage of User Interface](https://github.com/user-attachments/assets/15c4dc01-4875-4c36-82a7-1dea0367de91)  
+![HomePage of User Interface](https://github.com/user-attachments/assets/570df2cf-6971-4df1-b8d6-3b8c6f059d34) 
 *Figure 2: HomePage of User Interface*
 
-![Login Page of User Interface](https://github.com/user-attachments/assets/2d1523d9-903b-492f-a806-45d10dbc6bf1)  
-*Figure 3: Login Page of User Interface*
+![Login Page of User Interface](https://github.com/user-attachments/assets/98d47296-8b10-453c-bfa0-bede32577d30)
+ *Figure 3: Login Page of User Interface*
 
-![Register Page of User Interface](https://github.com/user-attachments/assets/c7e6dcc4-5978-4f32-98cd-51661b0c074b)  
+![Register Page of User Interface](https://github.com/user-attachments/assets/ec5e7442-a55c-422b-9ecd-868ce07d98ee)  
 *Figure 4: Register Page of User Interface*
 
-![Home Page 2 of User Interface](https://github.com/user-attachments/assets/8f73ce10-1b95-4757-b32c-1bcd921df842)  
+![Home Page 2 of User Interface](https://github.com/user-attachments/assets/916b0878-7257-429f-bcbf-98e99678895b)
 *Figure 5: Home Page 2 of User Interface*
 
-![Profile Page of User Interface](https://github.com/user-attachments/assets/13594d94-ecde-4c7b-a00a-6aa9808ef8a2)  
+![Profile Page of User Interface](https://github.com/user-attachments/assets/227c6298-6598-4e52-8d49-5254ec945a08)  
 *Figure 6: Profile Page of User Interface*
 
-![Settings Page of User Interface](https://github.com/user-attachments/assets/77fb3610-68fa-46f7-8a88-75f226e539db)  
+![Settings Page of User Interface](https://github.com/user-attachments/assets/460289c7-a8e8-402f-8100-0949c11ccfa9)  
 *Figure 7: Settings Page of User Interface*
 
-![Community Page of User Interface](https://github.com/user-attachments/assets/baf9f8fd-e31d-4ed4-a41c-1b80487e40b0)  
+![Listening Page User Interface](https://github.com/user-attachments/assets/6ac15a09-b143-4cb7-bc21-a66810a899a3)  
 *Figure 8: Community Page of User Interface*
 
-![Community Page of User Interface](https://github.com/user-attachments/assets/b682e6c7-f5b4-4ca6-b6eb-b8fb21ad4259)  
+![Community Page of User Interface](https://github.com/user-attachments/assets/6cbfed8e-8018-4739-a739-823abc619509)  
 *Figure 9: Community Page of User Interface*
 
 ### 3.1.2 Admin Interface
 
-![Admin Page Interface](https://github.com/user-attachments/assets/a4b78b3e-d3ec-4a0a-a46e-bc0b0723dce6)  
+![Admin Page Interface](https://github.com/user-attachments/assets/a82d3f46-e9b4-45f4-8bf0-3349edda6d65)  
 *Figure 10: Admin Page Interface*
 
 ---
