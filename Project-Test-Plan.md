@@ -112,8 +112,6 @@ A test case is considered **passed** if the actual output matches the expected o
 | FORM.LOGIN.01   | Wrong Credentials | High     | Login with wrong password, error shown             |
 | FORM.INVALID.01 | Prevent Double Submit | Medium | Double-click submit sends only one request         |
 
-... (DEVAMI VAR)
-
 
 ### 6.3 Graphical User Interface (GUI)
 
