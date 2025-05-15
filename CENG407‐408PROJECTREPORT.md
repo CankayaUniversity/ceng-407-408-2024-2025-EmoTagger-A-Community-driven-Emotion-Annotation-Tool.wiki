@@ -1,4 +1,4 @@
-[CENG407PROJECTREPORT](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Project%20Report.pdf)
+[CENG407-408PROJECTREPORT](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/projectreportceng408.pdf)
 
 # Introduction
 
@@ -699,7 +699,7 @@ The design of the webpage’s structure aims to offer an effective and smooth us
 
 ### 3.3 Performance Requirements
 
-The project requires optimization for a substantial music database and significant traffic levels. The site must provide a quick and smooth user experience, particularly while users search for songs, apply filters, and engage with the system. With over 10,000 songs and millions of user engagements, it's essential to handle database queries and user actions quickly with minimal delay. Moreover, because users will categorize songs according to the feelings they have while listening, the tagging system must operate efficiently and precisely.
+The project requires optimization for a substantial music database and significant traffic levels. The site must provide a quick and smooth user experience, particularly while users search for songs, apply filters, and engage with the system. With over 100 songs and millions of user engagements, it's essential to handle database queries and user actions quickly with minimal delay. Moreover, because users will categorize songs according to the feelings they have while listening, the tagging system must operate efficiently and precisely.
 
 ---
 
@@ -1104,12 +1104,12 @@ In conclusion, EmoTagger functions not only as a medium for labeling music based
 ---
 
 ### 6. Project Work Plan
-![image](https://github.com/user-attachments/assets/aef264d8-c42a-470a-8f0d-918d2ef86837)
+![workplanceng408](https://github.com/user-attachments/assets/c668123b-69f1-40ee-b521-0a8de2cd637e)
+
 
 - **Figure 35:** Sequence Diagram for Song and Emotion Data Analysis
 
-**Project Plan Link:**  
-[[Project Work Plan on GitHub](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Work%20Plan.xlsx)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Work%20Plan.png)
+[Project Work Plan on GitHub](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/workplanceng408.png)
 
 ---
 
