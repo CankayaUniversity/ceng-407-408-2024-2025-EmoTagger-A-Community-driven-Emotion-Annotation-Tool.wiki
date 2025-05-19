@@ -40,6 +40,8 @@ Name Surname | Student Number |   Github       |
 
 [Emotagger User Manual](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/EmoTagger%20Music%20Platform%20User%20Manual.pdf)
 
+[Emotagger Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/emotaggerporjectposterlastversion.pdf)
+
 
 
 ## Advisor:
