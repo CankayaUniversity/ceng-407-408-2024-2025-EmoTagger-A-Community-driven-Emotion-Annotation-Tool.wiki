@@ -26,7 +26,7 @@ Name Surname | Student Number |   Github       |
 
 ## Project Documents:
 
-[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Project%20Report.pdf)
+[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/projectreportceng408.pdf)
 
 [Project Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-EmoTagger-A-Community-driven-Emotion-Annotation-Tool/blob/main/Documents/Literature%20Review.pdf)
 
